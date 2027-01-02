@@ -1,0 +1,4 @@
+surum=102
+e1=robot-ekran1.bin,2609520,f3a27f339e34ddd30128fab9a8e06836
+e3=robot-ekran3.bin,3028160,2a8d1b8219ec230b3e362b9e98fc341a
+yeni=Coşkulu davul artık kesilmiyor. Sahur alarmına "bu gece kaldırma" geldi: yarın oruç tutmuyorum demen yeter.

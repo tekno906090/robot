@@ -1,0 +1,4 @@
+surum=104
+e1=robot-ekran1.bin,2617088,3ace1a83be6a3e04958601b05e2d7b80
+e3=robot-ekran3.bin,3037280,878cf875a0a9fe396cf0d09db8f5c1bd
+yeni=Ana ekranın sağ üstünde kime bağlı olduğum ve sinyal sayısı hep yazıyor: salonda Modem, yatak odasında Router.

@@ -1,0 +1,4 @@
+surum=92
+e1=robot-ekran1.bin,2603392,f232facfea3e4c6a5875a1f128729149
+e3=robot-ekran3.bin,2978656,ca9990e73d25b892b356194bfd39d707
+yeni=Alarm 3 kez çalıp susuyor, ardından notunu sesli okuyor. Gece robot kendi kendine konuşmuyor, uçakları yalnız sorunca söylüyor

@@ -1,0 +1,4 @@
+surum=101
+e1=robot-ekran1.bin,2609520,e91396e8e74bf8a3306c726006556791
+e3=robot-ekran3.bin,3026208,410889cc1028a99bf702e7c8ed719d6b
+yeni=Sahur alarmı geldi: davul ve ezan sesleri. Namaz vakitleri panelde. Gemini'ye daha çabuk bağlanıyorum, Türkçeyi daha iyi anlıyorum.

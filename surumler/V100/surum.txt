@@ -1,0 +1,4 @@
+surum=100
+e1=robot-ekran1.bin,2607200,f82b24e5dcee73a917fb04ed2a23b6f0
+e3=robot-ekran3.bin,3010336,a11b3d1ffd0f35695451185942b99a6a
+yeni=Kısa ve net konuşuyorum. Güncelleme notları artık ekranda. Konuşurken ekran akıcı, haber resmi sesle birlikte geliyor.

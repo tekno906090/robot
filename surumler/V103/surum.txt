@@ -1,0 +1,4 @@
+surum=103
+e1=robot-ekran1.bin,2617104,df48f86fb5929697637e67e76c208685
+e3=robot-ekran3.bin,3036624,377181c1890035fba54dd3b90dc75a11
+yeni=Evdeki en güçlü modeme kendim geçiyorum. Kime bağlı olduğum ve sinyal sayısı ekranda ve panelde yazıyor. Sinyal zayıfken sesi 2 saniye biriktirip başlıyorum, daha az kesiliyor.
